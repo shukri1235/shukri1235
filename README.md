@@ -31,6 +31,20 @@
 
 ---
 
+## ⚓ Final Year Project
+
+### AI Insights Digital Triplet Platform: Mooring Line Defect Monitoring
+
+A feasibility study: can ROV video, ROV telemetry and a defect detector be combined into one inspection platform that works as a whole?
+
+- Live and batch video pipelines share one GPU, with live frames always served first
+- Every defect sighting is tied to the ROV's depth and zone, and short incident clips are saved automatically
+- Gemini drafts inspection reports, and every claim is checked against the database before an engineer approves it
+- Tested against 37 requirements: 106 automated tests, 76 browser checks, and 10 of 13 acceptance criteria met
+
+`Python` `FastAPI` `YOLOv11n` `Gemini API` `SQLite` `pytest`
+
+
 ## 🚀 Projects
 
 | Project | Description |
