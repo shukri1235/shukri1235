@@ -44,6 +44,7 @@ A feasibility study: can ROV video, ROV telemetry and a defect detector be combi
 
 `Python` `FastAPI` `YOLOv11n` `Gemini API` `SQLite` `pytest`
 
+---
 
 ## 🚀 Projects
 
